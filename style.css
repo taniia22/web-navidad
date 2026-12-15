@@ -1,0 +1,80 @@
+@font-face {
+	font-family: 'tipo-caligrafica'; /* El nombre que tú quieras darle */
+   	src: url('tipo-caligrafica/Montreal.ttf') format('truetype'); /* Ruta a tu archivo de fuente */
+    	font-weight: normal;/* Cambia a 'bold' si es necesario */
+    	font-style: normal;
+}
+
+@font-face {
+	font-family: 'tipo-cuqui'; /* El nombre que tú quieras darle */
+    	src: url('tipo-cuqui/CraftXmasDEMO.otf') format('opentype'); /* Ruta a tu archivo de fuente */
+    	font-weight: normal;/* Cambia a 'bold' si es necesario */
+    	font-style: normal;
+}
+
+body {
+	color: black;
+	font-family: Garamond, arial;
+	background-color: #FFD1DC;
+	padding: 100px;
+	text-align: center
+}
+
+h1 {
+	font-family: 'tipo-cuqui';
+	color: #FF1493;
+	text-align: center
+}
+
+h2 {
+	font-family: 'Tipo-caramelo';
+	color: black;
+	text-align: center
+}
+
+img {	
+
+	max-width: 100%;
+	height: auto;
+	display: block;
+	margin: 0 auto;	
+}
+
+* { 
+	box-sizing: border-box;
+}
+
+tarjetas {
+	
+	background-img: #FF6EC7;
+	border-radius: 8px;
+}
+
+contenedor { 
+	width: min(100% - 2rem, 1100px);
+	margin-inline: auto;
+}
+
+hover {
+	transform: scale(1.0);
+}
+
+.galeria { 
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 16px;
+	background-color: #FF6EC7;
+	border-radius: 8px;
+}
+
+@media (min-width: 600px) { 
+	.galeria {
+		grid-template-columns: repeat(2, 1fr); 
+	}
+} 
+@media (min-width: 900px) {
+	.galeria {
+		grid-template-columns: repeat(3, 1fr);
+	}
+}
+
